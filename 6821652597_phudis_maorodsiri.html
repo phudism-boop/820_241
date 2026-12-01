@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก</title>
+</head>
+<body>
+    <h>ยินดีต้อนรับเข้าสู่ IKEA FAMILY</h1>
+  <p>กรอกข้อมูลเพื่อลงทะเบียน</p>
+
+    <p>
+      <label for="first-name">ชื่อ:</label><br>
+      <input type="text" id="first-name" name="first_name" placeholder="กรอกชื่อจริง">
+    </p>
+    <br>
+
+    <p>
+      <label for="last-name">นามสกุล:</label><br>
+      <input type="text" id="last-name" name="last_name" placeholder="กรอกนามสกุล">
+    </p>
+    <br>
+
+    <p>
+      <label>วันเกิด:</label><br>
+      <select name="birth_day">
+        <option value="">วัน</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+      </select>
+
+      <select name="birth_month">
+        <option value="">เดือน</option>
+        <option value="1">มกราคม</option>
+        <option value="2">กุมภาพันธ์</option>
+        <option value="3">มีนาคม</option>
+      </select>
+
+      <select name="birth_year">
+        <option value="">ปี</option>
+        <option value="2005">2005</option>
+        <option value="2006">2006</option>
+      </select>
+    </p>
+    <br>
+
+    <p>
+      <label for="email">อีเมล:</label><br>
+      <input type="email" id="email" name="email" placeholder="example@mail.com">
+    </p>
+    <br>
+
+    <p>
+      <label for="password">รหัสผ่าน:</label><br>
+      <input type="password" id="password" name="password">
+    </p>
+    <br>
+
+    <p>
+      <label for="confirm-password">ยืนยันรหัสผ่าน:</label><br>
+      <input type="password" id="confirm-password" name="confirm_password">
+    </p>
+    <br>
+    <p>
+      <label for="postal-code">รหัสไปรษณีย์:</label><br>
+      <select id="postal-code" name="postal_code">
+        <option value="">เลือกรหัสไปรษณีย์</option>
+        <option value="10110">10110</option>
+        <option value="73000">73000</option>
+      </select>
+    </p>
+    
+    <p>
+      <label for="province">จังหวัด:</label><br>
+      <select id="province" name="province">
+        <option value="">เลือกจังหวัด</option>
+        <option value="bangkok">กรุงเทพมหานคร</option>
+        <option value="nakhon-pathom">นครปฐม</option>
+      </select>
+    </p>
+    <br>
+
+    <p>
+      <label for="district">เขต:</label><br>
+      <select id="district" name="district">
+        <option value="">เลือกเขต/อำเภอ</option>
+      </select>
+    </p>
+    <br>
+
+    <p>
+      <label for="subdistrict">แขวง:</label><br>
+      <select id="subdistrict" name="subdistrict">
+        <option value="">เลือกแขวง/ตำบล</option>
+      </select>
+    </p>
+    <br>
+
+    <p>
+      <label for="address-1">ที่อยู่บรรทัดที่ 1:</label><br>
+      <input type="text" id="address-1" name="address_1" placeholder="บ้านเลขที่">
+    </p>
+    <br>
+
+    <p>
+      <label for="address-2">ที่อยู่บรรทัดที่ 2:</label><br>
+      <input type="text" id="address-2" name="address_2" placeholder="ถนน, หมู่บ้าน, คอนโด">
+    </p>
+    <br>
+
+    <h2>ข้อมูลเพิ่มเติมเกี่ยวกับที่อยู่อาศัย</h2>
+
+    <p>
+      <label for="living-situation">ลักษณะการอยู่อาศัย:</label><br>
+      <select id="living-situation" name="living_situation">
+        <option value="">เลือก</option>
+        <option value="alone">อยู่คนเดียว</option>
+        <option value="together">อยู่กับคู่/รูมเมท</option>
+        <option value="with-children">อยู่กับเด็ก</option>
+        <option value="multi-gen">ครอบครัวหลายช่วงวัย</option>
+      </select>
+    </p>
+    <br>
+
+    <p>
+      <label for="home-ownership">สถานะที่พัก:</label><br>
+      <select id="home-ownership" name="home_ownership">
+        <option value="">เลือก</option>
+        <option value="owned">เป็นเจ้าของ</option>
+        <option value="rented">เช่า</option>
+        <option value="undisclosed">ไม่ระบุ</option>
+      </select>
+    </p>
+    <br>
+
+    <p>
+      <label for="housing-type">ประเภทที่อยู่อาศัย:</label><br>
+      <select id="housing-type" name="housing_type">
+        <option value="">เลือก</option>
+        <option value="detached">บ้านเดี่ยว</option>
+        <option value="townhome">ทาวน์โฮม / ทาวน์เฮาส์</option>
+        <option value="condo">คอนโด / อพาร์ตเมนต์</option>
+        <option value="shophouse">อาคารพาณิชย์</option>
+        <option value="other">อื่นๆ</option>
+      </select>
+    </p>
+    <br>
+
+    <p>
+      <label for="preferred-store">สาขาที่สะดวก:</label><br>
+      <select id="preferred-store" name="preferred_store">
+        <option value="">เลือก</option>
+        <option value="bangna">บางนา</option>
+        <option value="bangyai">บางใหญ่</option>
+        <option value="sukhumvit">สุขุมวิท</option>
+        <option value="phuket">ภูเก็ต</option>
+        <option value="chiangmai">เชียงใหม่</option>
+        <option value="khonkaen">ขอนแก่น</option>
+      </select>
+    </p>
+    <br>
+
+    <p>
+      <label for="language">ภาษาที่ต้องการ:</label><br>
+      <select id="language" name="language">
+        <option value="">เลือก</option>
+        <option value="th">ไทย</option>
+        <option value="en">English</option>
+      </select>
+    </p>
+    <br>
+
+    
+    <p>
+      <input type="checkbox" id="marketing-consent" name="marketing_consent">
+      <label for="marketing-consent">ยินยอมรับข่าวสารและโปรโมชัน</label>
+      <p>
+        <input type="checkbox" id="via-email" name="channel_email">
+        <label for="via-email">ทางอีเมล</label>
+        <input type="checkbox" id="via-sms" name="channel_sms">
+        <label for="via-sms">ทาง SMS</label>
+      </p>
+    </p>
+    <br>
+
+    <p>
+      <input type="checkbox" id="data-consent" name="data_consent">
+      <label for="data-consent">ยินยอมให้เก็บและใช้ข้อมูลส่วนบุคคล</label>
+    </p>
+    <br>
+
+    <p>
+      <input type="checkbox" id="terms-consent" name="terms_consent">
+      <label for="terms-consent">ยอมรับเงื่อนไขการใช้งานและนโยบายความเป็นส่วนตัว</label>
+    </p>
+    <br>
+
+    <p>
+      <label for="phone">เบอร์โทรศัพท์:</label><br>
+      <select name="country_code">
+        <option value="+66">+66</option>
+      </select>
+      <input type="tel" id="phone" name="phone" placeholder="หมายเลขโทรศัพท์">
+    </p>
+    <br>
+
+    <button type="submit">ส่งรหัสยืนยัน</button>
+    <br>
+  </form>
+</body>
+</html>
